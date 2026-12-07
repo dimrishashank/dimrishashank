@@ -69,7 +69,7 @@ I am a software engineer focused on building reliable, end-to-end software syste
 - **Repository:** [dimrishashank/Custom-Multithreaded-HTTP-Web-Server](https://github.com/dimrishashank/Custom-Multithreaded-HTTP-Web-Server)
 - **Problem Statement:** Single-threaded and naive thread-per-connection servers suffer head-of-line blocking, thread-creation overhead, and socket drops under high concurrent traffic.
 - **Engineered Solution:** Built an RFC-compliant HTTP/1.1 web server from scratch in Core Java using raw TCP/IP `ServerSocket`, a pre-warmed bounded `ThreadPoolExecutor`, dynamic header routing, and an in-memory GZIP/ETag static asset cache.
-- **Key Technical Highlight:** Sustains 300+ simultaneous connections with 0% socket drops and 10,500+ mixed GET/POST requests at ~7.9K req/s, with pure-Java benchmarks comparing Single-Threaded, Thread-Per-Request, and ThreadPool architectures.
+- **Key Technical Highlight:** Sustains 300+ simultaneous connections with 0% socket drops across both a 10,500-request Java harness and 10,000-request Apache Benchmark (`ab`) suites (up to 19.5K req/s on dynamic header-routed endpoints).
 - **Core Stack:** `Core Java` `TCP/IP Sockets` `ThreadPoolExecutor` `HTTP/1.1` `Concurrency` `Dynamic Routing`
 
 ---
