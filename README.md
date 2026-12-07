@@ -17,7 +17,7 @@
 
 I am a software engineer focused on building reliable, end-to-end software systems. My work bridges structured backend architectures, object-oriented systems design, and applied machine learning models for computer vision and predictive risk intelligence.
 
-- **Backend Architecture & Data Access:** Designing modular systems using clean Data Access Object (DAO) patterns, relational database persistence (MySQL), and structured RESTful service contracts.
+- **Backend Architecture & Data Access:** Designing concurrent TCP/IP network servers, modular Data Access Object (DAO) layers, relational database persistence (MySQL/SQLite), and structured RESTful service contracts.
 - **Applied Machine Learning & CV:** Implementing practical ML systems—from real-time biomechanical pose estimation and joint-angle tracking (MediaPipe) to supply-chain risk forecasting with explainable AI (XGBoost, PyTorch, SHAP).
 - **Modern Full-Stack Engineering:** Developing responsive, component-driven user interfaces using TypeScript, React 18, and Tailwind CSS backed by Python and Java application services.
 
@@ -59,7 +59,22 @@ I am a software engineer focused on building reliable, end-to-end software syste
 
 ---
 
-### 3. Smart Library Management System (Enterprise Architecture)
+### 3. Custom Multithreaded HTTP Web Server
+<p align="center">
+  <a href="https://github.com/dimrishashank/Custom-Multithreaded-HTTP-Web-Server">
+    <img src="assets/graphics/showcase/card-http-server.svg" alt="Custom Multithreaded HTTP Web Server Architecture" width="100%"/>
+  </a>
+</p>
+
+- **Repository:** [dimrishashank/Custom-Multithreaded-HTTP-Web-Server](https://github.com/dimrishashank/Custom-Multithreaded-HTTP-Web-Server)
+- **Problem Statement:** Single-threaded and naive thread-per-connection servers suffer head-of-line blocking, thread-creation overhead, and socket drops under high concurrent traffic.
+- **Engineered Solution:** Built an RFC-compliant HTTP/1.1 web server from scratch in Core Java using raw TCP/IP `ServerSocket`, a pre-warmed bounded `ThreadPoolExecutor`, dynamic header routing, and an in-memory GZIP/ETag static asset cache.
+- **Key Technical Highlight:** Sustains 300+ simultaneous connections with 0% socket drops and 10,500+ mixed GET/POST requests at ~7.9K req/s, with pure-Java benchmarks comparing Single-Threaded, Thread-Per-Request, and ThreadPool architectures.
+- **Core Stack:** `Core Java` `TCP/IP Sockets` `ThreadPoolExecutor` `HTTP/1.1` `Concurrency` `Dynamic Routing`
+
+---
+
+### 4. Smart Library Management System (Enterprise Architecture)
 <p align="center">
   <a href="https://github.com/dimrishashank/Library-Management-System">
     <img src="assets/graphics/showcase/card-library-system.svg" alt="Smart Library Management System 3-Tier DAO Architecture" width="100%"/>
@@ -74,7 +89,7 @@ I am a software engineer focused on building reliable, end-to-end software syste
 
 ---
 
-### 4. VirtualEnvi — Interactive Experience Platform
+### 5. VirtualEnvi — Interactive Experience Platform
 <p align="center">
   <a href="https://github.com/dimrishashank/virtualenvi">
     <img src="assets/graphics/showcase/card-virtualenvi.svg" alt="VirtualEnvi Platform Reactive Motion Interface" width="100%"/>
@@ -96,7 +111,7 @@ I am a software engineer focused on building reliable, end-to-end software syste
 | Engineering Domain | Technologies &amp; Frameworks |
 |---|---|
 | **Programming Languages** | Java, Python, TypeScript, JavaScript, SQL, HTML5/CSS3 |
-| **Backend &amp; Systems** | Flask, JDBC, RESTful API Design, Data Access Object (DAO) Pattern, OOP |
+| **Backend &amp; Systems** | Core Java Concurrency, TCP/IP Sockets, HTTP/1.1, Flask, JDBC, RESTful API Design, DAO Pattern, OOP |
 | **Machine Learning &amp; CV** | PyTorch, XGBoost, MediaPipe (Pose Estimation), SHAP (Explainable AI), Scikit-Learn |
 | **Frontend Engineering** | React 18, Tailwind CSS, Framer Motion, Component-Driven Composition |
 | **Data &amp; Developer Tools** | MySQL, Git, GitHub, Bun, Netlify, Vite, Jupyter Notebooks |
