@@ -40,7 +40,7 @@ I am a software engineer focused on building reliable, end-to-end software syste
 - **Problem Statement:** Athletic performance evaluation often relies on subjective observation or manual repetition logging, resulting in undetected biomechanical deviations and unmeasured athletic fatigue.
 - **Engineered Solution:** Formulated an end-to-end analytics platform executing real-time body landmark detection, automated repetition counting, form deviation scoring, and joint-angle telemetry.
 - **Key Technical Highlight:** Couples a MediaPipe computer vision inference pipeline with a Flask REST API backend and a high-performance React 18 / TypeScript interface with Bun and Tailwind CSS.
-- **Core Stack:** `TypeScript` `React 18` `Python` `Flask` `MediaPipe` `MySQL` `Tailwind CSS`
+- **Core Stack:** `TypeScript` `React 18` `Python` `Flask` `MediaPipe` `MongoDB` `Tailwind CSS`
 
 ---
 
