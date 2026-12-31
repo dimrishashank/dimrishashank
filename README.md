@@ -37,8 +37,8 @@ I am a software engineer focused on building reliable, end-to-end software syste
 </p>
 
 - **Repository:** [dimrishashank/EMG-Prosthetic-Hand-Control](https://github.com/dimrishashank/EMG-Prosthetic-Hand-Control)
-- **Engineered Solution:** Two-phase dual-sensor-supervised, sensorless-deployed sEMG control pipeline across `10,000` samples (`1,880` windows, `4` subjects × `5` loads) commanding a 3D-printed 5-finger prosthetic hand.
-- **Key Technical Highlight:** Compact `112,932`-parameter PyTorch `1D-CNN + Bi-LSTM` (`94.71%` 3-zone chrono accuracy, `72.95 ms` loop) and `Hybrid RF LUT` (`72.0 ms` loop) paired with anti-brownout alternating-PWM Arduino C++ firmware (`12 ms` tick).
+- **Engineered Solution:** A five-finger prototype uses paired muscle and force signals for training, then sEMG alone at runtime. The dataset covers 10,000 observations and 1,880 windows across four subjects and five loads.
+- **Key Technical Highlight:** Compact `112,932`-parameter PyTorch `1D-CNN + Bi-LSTM` (`94.71%` 3-zone chrono accuracy, `72.95 ms` timing budget) and `Hybrid RF LUT` (`72.0 ms` timing budget) paired with staggered-servo Arduino C++ firmware (`12 ms` tick).
 - **Core Stack:** `Python` `PyTorch` `Scikit-Learn` `Arduino C++` `sEMG` `Signal Processing`
 
 ---
@@ -82,8 +82,8 @@ I am a software engineer focused on building reliable, end-to-end software syste
 
 - **Repository:** [dimrishashank/Custom-Multithreaded-HTTP-Web-Server](https://github.com/dimrishashank/Custom-Multithreaded-HTTP-Web-Server)
 - **Problem Statement:** Single-threaded and naive thread-per-connection servers suffer head-of-line blocking, thread-creation overhead, and socket drops under high concurrent traffic.
-- **Engineered Solution:** Built an RFC-compliant HTTP/1.1 web server from scratch in Core Java using raw TCP/IP `ServerSocket`, a pre-warmed bounded `ThreadPoolExecutor`, dynamic header routing, and an in-memory GZIP/ETag static asset cache.
-- **Key Technical Highlight:** Sustains 300+ simultaneous connections with 0% socket drops across both a 10,500-request Java harness and 10,000-request Apache Benchmark (`ab`) suites (up to 19.5K req/s on dynamic header-routed endpoints).
+- **Engineered Solution:** Built an HTTP/1.1 web server in Core Java using TCP `ServerSocket`, a pre-warmed bounded `ThreadPoolExecutor`, dynamic header routing, and an in-memory GZIP/ETag static asset cache.
+- **Key Technical Highlight:** A short Linux loopback test of GET /api/info v2 completed 10,000 requests at concurrency 250, with 21,567.81 requests/s and zero reported failures. [View the report](https://github.com/dimrishashank/Custom-Multithreaded-HTTP-Web-Server/blob/main/benchmarks/linux_ab_results.txt)
 - **Core Stack:** `Core Java` `TCP/IP Sockets` `ThreadPoolExecutor` `HTTP/1.1` `Concurrency` `Dynamic Routing`
 
 ---
