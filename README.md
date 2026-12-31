@@ -29,7 +29,21 @@ I am a software engineer focused on building reliable, end-to-end software syste
 
 ## 🚀 Featured Engineering Projects
 
-### 1. AI Sports Performance & Biomechanics Platform
+### 1. EMG-Based AI Prosthetic Hand Control (Embedded AI &amp; Biosignals)
+<p align="center">
+  <a href="https://github.com/dimrishashank/EMG-Prosthetic-Hand-Control">
+    <img src="assets/graphics/showcase/card-emg-prosthetic.svg" alt="EMG-Based AI Prosthetic Hand Control Architecture" width="100%"/>
+  </a>
+</p>
+
+- **Repository:** [dimrishashank/EMG-Prosthetic-Hand-Control](https://github.com/dimrishashank/EMG-Prosthetic-Hand-Control)
+- **Engineered Solution:** Two-phase dual-sensor-supervised, sensorless-deployed sEMG control pipeline across `10,000` samples (`1,880` windows, `4` subjects × `5` loads) commanding a 3D-printed 5-finger prosthetic hand.
+- **Key Technical Highlight:** Compact `112,932`-parameter PyTorch `1D-CNN + Bi-LSTM` (`94.71%` 3-zone chrono accuracy, `72.95 ms` loop) and `Hybrid RF LUT` (`72.0 ms` loop) paired with anti-brownout alternating-PWM Arduino C++ firmware (`12 ms` tick).
+- **Core Stack:** `Python` `PyTorch` `Scikit-Learn` `Arduino C++` `sEMG` `Signal Processing`
+
+---
+
+### 2. AI Sports Performance &amp; Biomechanics Platform
 <p align="center">
   <a href="https://github.com/dimrishashank/Ai-Sports-platform">
     <img src="assets/graphics/showcase/card-ai-sports.svg" alt="AI Sports Analytics Platform Architecture & Pose Estimation" width="100%"/>
@@ -44,7 +58,7 @@ I am a software engineer focused on building reliable, end-to-end software syste
 
 ---
 
-### 2. Supply Chain Disruption Risk Intelligence Framework
+### 3. Supply Chain Disruption Risk Intelligence Framework
 <p align="center">
   <a href="https://github.com/dimrishashank/Supply-Chain-Disruption-Prediction">
     <img src="assets/graphics/showcase/card-supply-chain.svg" alt="Supply Chain Risk Intelligence Framework & SHAP Explainability" width="100%"/>
@@ -59,7 +73,7 @@ I am a software engineer focused on building reliable, end-to-end software syste
 
 ---
 
-### 3. Custom Multithreaded HTTP Web Server
+### 4. Custom Multithreaded HTTP Web Server
 <p align="center">
   <a href="https://github.com/dimrishashank/Custom-Multithreaded-HTTP-Web-Server">
     <img src="assets/graphics/showcase/card-http-server.svg" alt="Custom Multithreaded HTTP Web Server Architecture" width="100%"/>
@@ -74,7 +88,7 @@ I am a software engineer focused on building reliable, end-to-end software syste
 
 ---
 
-### 4. Smart Library Management System (Enterprise Architecture)
+### 5. Smart Library Management System (Enterprise Architecture)
 <p align="center">
   <a href="https://github.com/dimrishashank/Library-Management-System">
     <img src="assets/graphics/showcase/card-library-system.svg" alt="Smart Library Management System 3-Tier DAO Architecture" width="100%"/>
@@ -89,7 +103,7 @@ I am a software engineer focused on building reliable, end-to-end software syste
 
 ---
 
-### 5. VirtualEnvi — Interactive Experience Platform
+### 6. VirtualEnvi — Interactive Experience Platform
 <p align="center">
   <a href="https://github.com/dimrishashank/virtualenvi">
     <img src="assets/graphics/showcase/card-virtualenvi.svg" alt="VirtualEnvi Platform Reactive Motion Interface" width="100%"/>
